@@ -21,12 +21,16 @@
 
 #### Objective
 [explain the goal of the app]
+Share your life with your friends through photos and videos.
 
 #### Audience
 [who is this app targeting?]
+Youth who want to keep in touch & communicate with their friends. Little to medium disposable income; app used mostly to update and be updated on personal lives.
 
 #### Experience
 [how will your users interact with this app?]
+I want to be able to post photos to my profile, so my friends can see them. I want to be validated by my friends through likes and comments, and I want to build friendships by validating others.
+
 
 [Back to top ^](#)
 
